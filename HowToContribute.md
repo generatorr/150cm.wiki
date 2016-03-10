@@ -45,3 +45,5 @@
 ### Änderungen in den eigenen Bereich ("Branch") hochladen
 
 ### Änderungen in das Original-Repository aufnehmen lassen
+
+### Das eigene Repository aktuell halten
