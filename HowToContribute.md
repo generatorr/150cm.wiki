@@ -15,19 +15,19 @@
 ## Begriffe
 
 ### Was ist git?
-* git ist eine Versionsverwaltung. Programmierer benutzen Versionsverwaltungen, um den Überblick zu behalten, wenn es kompliziert wird. Kompliziert wird es wenn 
-** mehr als eine Person mitarbeitet
-** mehr als eine Datei zu bearbeiten ist
-** das Projekt über einen längeren Zeitraum läuft (mehr als ein Tag).
+* git ist eine Versionsverwaltung. Erfahrene Programmierer benutzen Versionsverwaltungen, um den Überblick zu behalten, wenn es kompliziert wird. Kompliziert wird es wenn 
+ * mehr als eine Person mitarbeitet
+ * mehr als eine Datei zu bearbeiten ist
+ * das Projekt länger als einen Tag läuft (eines dieser Kriterien genügt)
 * Man kann es sich wie einen dicken "RÜCKGÄNGIG" Knopf im Projekt vorstellen: Mit einer Versionsverwaltung kann man jederzeit einen alten Stand der Quelltexte wiederherstellen, und man hat eine vollständige Historie, wer wann was geändert hat.
-* git ist eine besonders tolle Versionsverwaltung für verteilte Teams, und bietet Vieles; wir nutzen nur einen kleinen Teil. Es gibt eine Menge Anleitungen ("git in 5 minutes"...), und man kann sich leicht verrennen.
+* git ist eine besonders tolle Versionsverwaltung für verteilte Teams, und bietet Vieles; wir nutzen nur einen kleinen Teil. Es gibt eine Menge Anleitungen im Internet ("git in 5 minutes"...), und man kann sich leicht verrennen. Ein guter Einstiegspunkt für Leute die mehr wissen wollen ist die (Wikipediaseite)[https://de.wikipedia.org/wiki/Git].
 * Wichtige Begriffe sind
-** Repository 
-** Branch
-** Checkout
-** Commit
-** Push
-** Pull-Request
+ * Repository 
+ * Branch
+ * Checkout
+ * Commit
+ * Push
+ * Pull-Request
 
 ### Was ist github.com?
 
