@@ -15,7 +15,8 @@
 ## Begriffe
 
 ### Was ist git?
-* git ist eine Versionsverwaltung. Erfahrene Programmierer benutzen Versionsverwaltungen, um den Überblick zu behalten, wenn es kompliziert wird. Kompliziert wird es wenn 
+* git ist eine Versionsverwaltung. 
+* Erfahrene Programmierer benutzen Versionsverwaltungen, um den Überblick zu behalten, wenn es kompliziert wird. Kompliziert wird es wenn 
  * mehr als eine Person mitarbeitet
  * mehr als eine Datei zu bearbeiten ist
  * das Projekt länger als einen Tag läuft (eines dieser Kriterien genügt)
