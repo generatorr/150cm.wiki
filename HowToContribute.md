@@ -9,7 +9,7 @@
   eingebundenen Bildern und Videos, sowie Skriptaufrufen ("bootstrap", siehe unten).
 * Um eine HTML-Seite zu bearbeiten, wären ein paar Grundlagen nicht schlecht; die bekommt man [hier bei SelfHtml](http://selfhtml.org/)
 * Für die gemeinsame Arbeit an einem solchen Projekt haben sich Versionsverwaltungsssysteme sehr bewährt (z.B. "git"). Das macht die Sache zwar erstmal komplizierter, als z.B. Bausteine per Mail auszutauschen, wenn man es aber einmal verstanden hat, ist es eine klare Sache.
-* Das eine ist die gemeinsame Arbeit an den Quelltexte -- das andere ist die Veröffentlichung der Seite auf einem Webserver. 
+* Das eine ist die gemeinsame Arbeit an den Quelltexten -- das andere ist die Veröffentlichung der Seite auf einem Webserver. 
   In dieser Anleitung geht es ausschließlich um die gemeinsame Arbeit an den Quelltexten.
 
 ## Begriffe
