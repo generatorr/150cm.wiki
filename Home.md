@@ -1,1 +1,1 @@
-[HowToContribute]
+HowToContribute
