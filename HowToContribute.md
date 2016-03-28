@@ -12,9 +12,7 @@
 * Das eine ist die gemeinsame Arbeit an den Quelltexten -- das andere ist die Veröffentlichung der Seite auf einem Webserver. 
   In dieser Anleitung geht es ausschließlich um die gemeinsame Arbeit an den Quelltexten.
 
-## Begriffe
-
-### Was ist git?
+## Was ist git?
 * git ist eine Versionsverwaltung. 
 * Erfahrene Programmierer benutzen Versionsverwaltungen, um den Überblick zu behalten, wenn es kompliziert wird. Kompliziert wird es wenn 
  * mehr als eine Person mitarbeitet
@@ -24,26 +22,11 @@
 * git ist eine besonders tolle Versionsverwaltung für verteilte Teams, und bietet Vieles; wir nutzen nur einen kleinen Teil. Es gibt eine Menge Anleitungen im Internet ("git in 5 minutes"...), und man kann sich leicht verrennen. Ein guter Einstiegspunkt für Leute die mehr wissen wollen ist die [Wikipediaseite](https://de.wikipedia.org/wiki/Git).
 * Wichtige Begriffe sind
  * Repository 
- * Branch
+ * Fork
  * Checkout
  * Commit
  * Push
  * Pull-Request
+ * Pull
 
-### Was ist github.com?
-
-### Was ist bootstrap?
-
-## Die Webseite bearbeiten
-
-### Abspalten ("fork") des Original-Repository
-
-### Die Quelldateien holen
-
-### Die Quelldateien bearbeiten und ausprobieren
-
-### Änderungen in den eigenen Bereich ("Branch") hochladen
-
-### Änderungen in das Original-Repository aufnehmen lassen
-
-### Das eigene Repository aktuell halten
+### Schritt für Schritt
