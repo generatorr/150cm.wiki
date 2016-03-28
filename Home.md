@@ -1,1 +1,1 @@
-[HowToContribute](HowToContribute)
+siehe https://github.com/generatorr/150cmTutorial/wiki/HowToContribute
